@@ -16,6 +16,6 @@ public:
                 return len;
             }
         }
-        return -1;
+      //  return -1;
     }
 };
