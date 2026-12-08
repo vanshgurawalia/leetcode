@@ -4,7 +4,7 @@ public:
         int j = s.size()-1;
         int len = 0;
         
-        while(j>=0){
+        while(true){
             if(s[j] == ' '){
                 j--;
             }
@@ -14,7 +14,6 @@ public:
                     len++;
                 }
                 return len;
-                //break;
             }
         }
         return -1;
